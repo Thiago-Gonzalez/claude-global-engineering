@@ -1,0 +1,14 @@
+{
+  "package": "claude-code-global-engineering",
+  "source": "kiro-global-engineering-v3.1",
+  "agents": 10,
+  "rules": 10,
+  "skills": 19,
+  "notes": [
+    "Kiro-specific frontmatter fields were removed and Claude Code subagent frontmatter was generated.",
+    "Kiro Steering was converted into CLAUDE.md and Claude Code rules.",
+    "Kiro workflow playbooks were converted into Claude Code skills.",
+    "Kiro permissions.yaml was not copied because permission schemas differ; settings.json starts conservative.",
+    "No active hooks or MCP servers are configured."
+  ]
+}
